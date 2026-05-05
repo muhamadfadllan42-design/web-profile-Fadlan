@@ -1,0 +1,158 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:black;color:white;overflow-x:hidden}
+
+/* Bintang */
+#stars span{
+  position:absolute;width:2px;height:2px;background:white;
+  animation:blink 2s infinite alternate;
+}
+@keyframes blink{from{opacity:.3}to{opacity:1}}
+
+/* Orbit */
+/* ================= PLANET FIX ================= */
+.planets {
+  position: fixed;
+  top: 30%;
+  right: -200%;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  animation: movePlanets 45s linear infinite;
+  z-index: 0;
+}
+
+.planets img {
+  object-fit: contain;
+}
+
+/* ukuran realistis */
+.sun { width: 260px; }
+.mercury { width: 60px; }
+.venus { width: 90px; }
+.earth { width: 95px; }
+.mars { width: 75px; }
+.jupiter { width: 180px; }
+.saturn { width: 170px; }
+.uranus { width: 120px; }
+.neptune { width: 120px; }
+
+@keyframes movePlanets {
+  from { right: -200%; }
+  to { right: 150%; }
+}
+
+/* Layer */
+#meteor-layer{position:fixed;width:100%;height:100%;z-index:1}
+.hero,.section,footer{position:relative;z-index:5}
+
+/* Profil */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center}
+.profile-wrapper{
+  width:150px;height:150px;border-radius:50%;padding:5px;
+  animation:glow 2s infinite alternate
+}
+.profile{
+  width:100%;height:100%;border-radius:50%;
+  object-fit:cover;border:3px solid #00aaff
+}
+@keyframes glow{
+  from{box-shadow:0 0 8px #00aaff}
+  to{box-shadow:0 0 18px #00aaff}
+}
+.name{margin:12px 0;font-size:22px}
+
+/* Box */
+.box{background:rgba(255,255,255,.08);border-radius:14px;padding:14px;margin:6px}
+.accordion-header{display:flex;justify-content:center;cursor:pointer}
+.accordion-content{max-height:0;overflow:hidden;transition:.5s}
+.accordion.active{animation:glow 2s infinite alternate}
+.accordion.active .accordion-content{max-height:500px}
+
+/* Work */
+.work-card{
+  display:flex;gap:12px;cursor:pointer;
+  background:rgba(255,255,255,.1);
+  padding:10px;border-radius:12px;
+  transition:.3s;
+}
+.work-card:hover{transform:scale(1.05);box-shadow:0 0 15px #00aaff}
+.work-card img{width:60px}
+
+/* Icon */
+.social-icon {
+  font-size: 28px;
+  margin: 10px;
+  color: white;
+  cursor: pointer;
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+/* efek hover */
+.social-icon:hover {
+  transform: scale(1.3);
+}
+
+/* Music */
+.music-box{
+  position:fixed;bottom:15px;right:15px;
+  background:rgba(0,170,255,.3);
+  padding:10px;border-radius:10px;cursor:pointer
+}
+
+/* Spaceship */
+#spaceship{
+  position:fixed;width:90px;z-index:3
+}
+
+/* Spin */
+.spin{animation:spinShip 2s linear}
+@keyframes spinShip{from{transform:rotate(0)}to{transform:rotate(720deg)}}
+
+main {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+.box {
+  width: 100%;
+  max-width: 400px;
+  margin: 8px auto;
+}
+
+/* BACKGROUND ANIMATION (JANGAN BLOK KLIK) */
+.planets,
+#meteor-layer,
+#stars {
+  pointer-events: none;
+}
+
+/* KONTEN HARUS PALING ATAS */
+main,
+.hero,
+.section,
+footer {
+  position: relative;
+  z-index: 10;
+}
+
+.work-card {
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.work-card:hover {
+  transform: scale(1.05);
+}
+
+.music-box {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  background: rgba(0,170,255,.3);
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  z-index: 20; /* DI ATAS SEMUA */
+}
