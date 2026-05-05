@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Space Profile</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<div class="planets">
+  <img src="sun.png" class="sun">
+  <img src="mercury.png" class="mercury">
+  <img src="venus.png" class="venus">
+  <img src="earth.png" class="earth">
+  <img src="mars.png" class="mars">
+  <img src="jupiter.png" class="jupiter">
+  <img src="saturn.png" class="saturn">
+  <img src="uranus.png" class="uranus">
+  <img src="neptune.png" class="neptune">
+</div>
+
+<div id="meteor-layer"></div>
+
+<img src="spaceship.png" id="spaceship">
+
+<main>
+
+<section class="hero">
+  <div class="profile-wrapper">
+    <img src="profile.jpg" class="profile">
+  </div>
+  <h1 class="name">M. Fadlan Syahrudin</h1>
+
+  <div class="accordion box active">
+    <div class="accordion-header">
+      <h2>About Me</h2><span>⌄</span>
+    </div>
+    <div class="accordion-content">
+      <p>
+        Aku adalah pelajar SMP yang suka belajar programming,
+        membuat website, dan menikmati keindahan langit malam.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section compact">
+  <div class="accordion box">
+    <div class="accordion-header">
+      <h2>Hobbies</h2><span>⌄</span>
+    </div>
+    <div class="accordion-content">
+      <p>💻 Programming</p>
+      <p>🎮 Bermain game</p>
+      <p>📚 Membaca</p>
+      <p>💪 Berolahraga</p>
+      <p>🌌 Melihat bintang</p>
+      <p>🎧 Musik</p>
+    </div>
+  </div>
+</section>
+
+<section class="section compact">
+  <div class="accordion box">
+    <div class="accordion-header">
+      <h2>My Work</h2><span>⌄</span>
+    </div>
+    <div class="accordion-content">
+      <div class="work-card" onclick="window.location.href='./jurnal.html'">
+        <img src="journal-icon.png">
+        <div>
+          <h3>Jurnal 7 Kebiasaan Anak Indonesia Hebat</h3>
+          <p>(7 KAIH)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section compact">
+  <div class="box">
+    <h2>Contacts</h2>
+<div class="social-icons">
+
+  <a href="https://wa.me/6281381746986" target="_blank" class="social-icon">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <a href="https://www.tiktok.com/@memory.fragility" target="_blank" class="social-icon">
+    <i class="fab fa-tiktok"></i>
+  </a>
+
+  <a href="https://instagram.com/idkwhatihavetoputinhere" target="_blank" class="social-icon">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://discord.com/users/theweird_oneq" target="_blank" class="social-icon">
+    <i class="fab fa-discord"></i>
+  </a>
+
+  <a href="https://github.com/muhamadfadllan42-design" target="_blank" class="social-icon">
+    <i class="fab fa-github"></i>
+  </a>
+
+</div>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 M. Fadlan Syahrudin</footer>
+
+<div class="music-box" id="musicBox">Play music</div>
+
+<audio id="music" src="mysterygirl.mp3" preload="auto"></audio>
+<div id="visualizer"></div>
+    
+<script src="script.js"></script>
+</body>
+</html>
